@@ -1,0 +1,58 @@
+[
+  {
+    "type": "production",
+    "asset_id": "EQ001",
+    "name": "Máy CNC Haas",
+    "purchase_date": "2024-03-10",
+    "department_id": "DEP001",
+    "status": "ACTIVE",
+    "operating_hours": 5400
+  },
+  {
+    "type": "production",
+    "asset_id": "EQ002",
+    "name": "Máy ép nhựa 200T",
+    "purchase_date": "2023-07-01",
+    "department_id": "DEP001",
+    "status": "ACTIVE",
+    "operating_hours": 8200
+  },
+  {
+    "type": "electronic",
+    "asset_id": "EQ003",
+    "name": "Máy chủ Dell R740",
+    "purchase_date": "2024-01-15",
+    "department_id": "DEP002",
+    "status": "ACTIVE",
+    "warranty_expiry": "2027-01-15"
+  },
+  {
+    "type": "electronic",
+    "asset_id": "EQ004",
+    "name": "UPS APC 3kVA",
+    "purchase_date": "2022-05-20",
+    "department_id": "DEP002",
+    "status": "ACTIVE",
+    "warranty_expiry": null
+  },
+  {
+    "type": "vehicle",
+    "asset_id": "EQ005",
+    "name": "Xe tải Hyundai 2.5T",
+    "purchase_date": "2021-09-09",
+    "department_id": "DEP003",
+    "status": "ACTIVE",
+    "plate_number": "29C-123.45",
+    "mileage_km": 85000
+  },
+  {
+    "type": "vehicle",
+    "asset_id": "EQ006",
+    "name": "Xe nâng Toyota",
+    "purchase_date": "2023-02-02",
+    "department_id": "DEP003",
+    "status": "BROKEN",
+    "plate_number": "NX-0207",
+    "mileage_km": 12000
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "department_id": "DEP001",
+    "name": "Xưởng sản xuất",
+    "location": "Khu A"
+  },
+  {
+    "department_id": "DEP002",
+    "name": "Phòng máy chủ",
+    "location": "Tầng 3"
+  },
+  {
+    "department_id": "DEP003",
+    "name": "Đội xe",
+    "location": "Bãi xe phía sau"
+  }
+]

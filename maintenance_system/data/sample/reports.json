@@ -1,0 +1,20 @@
+[
+  {
+    "report_id": "BR001",
+    "asset_id": "EQ002",
+    "reported_date": "2026-11-20",
+    "description": "Máy ép kêu to, rung mạnh",
+    "severity": "HIGH",
+    "handled": true,
+    "work_order_id": "WO001"
+  },
+  {
+    "report_id": "BR002",
+    "asset_id": "EQ006",
+    "reported_date": "2026-12-17",
+    "description": "Xe nâng không lên được càng",
+    "severity": "MEDIUM",
+    "handled": true,
+    "work_order_id": "WO002"
+  }
+]

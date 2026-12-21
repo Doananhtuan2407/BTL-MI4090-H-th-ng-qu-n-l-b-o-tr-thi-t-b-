@@ -1,0 +1,38 @@
+[
+  {
+    "order_id": "WO001",
+    "asset_id": "EQ002",
+    "order_type": "CORRECTIVE",
+    "created_date": "2026-11-20",
+    "description": "Máy ép kêu to, rung mạnh",
+    "status": "COMPLETED",
+    "technician_id": "TECH001",
+    "start_date": "2026-11-21",
+    "end_date": "2026-11-22",
+    "labor_cost": 900000.0,
+    "usages": [
+      {
+        "part_id": "PART001",
+        "quantity": 4,
+        "unit_price_at_use": 45000
+      }
+    ],
+    "source_report_id": "BR001",
+    "schedule_id": null
+  },
+  {
+    "order_id": "WO002",
+    "asset_id": "EQ006",
+    "order_type": "CORRECTIVE",
+    "created_date": "2026-12-17",
+    "description": "Xe nâng không lên được càng",
+    "status": "ASSIGNED",
+    "technician_id": "TECH003",
+    "start_date": null,
+    "end_date": null,
+    "labor_cost": 0.0,
+    "usages": [],
+    "source_report_id": "BR002",
+    "schedule_id": null
+  }
+]

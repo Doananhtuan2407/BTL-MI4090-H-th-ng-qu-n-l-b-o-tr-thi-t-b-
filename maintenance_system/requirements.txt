@@ -1,0 +1,1 @@
+# Chương trình chỉ dùng thư viện chuẩn của Python (>= 3.9), không cần cài thêm gói nào để chạy.

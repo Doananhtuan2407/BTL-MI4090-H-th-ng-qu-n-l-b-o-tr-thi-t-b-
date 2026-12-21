@@ -1,0 +1,30 @@
+[
+  {
+    "technician_id": "TECH001",
+    "name": "Nguyễn Văn An",
+    "specialty": "production",
+    "max_active_orders": 3,
+    "active_order_count": 0
+  },
+  {
+    "technician_id": "TECH002",
+    "name": "Trần Thị Bình",
+    "specialty": "electronic",
+    "max_active_orders": 3,
+    "active_order_count": 0
+  },
+  {
+    "technician_id": "TECH003",
+    "name": "Lê Văn Cường",
+    "specialty": "vehicle",
+    "max_active_orders": 3,
+    "active_order_count": 1
+  },
+  {
+    "technician_id": "TECH004",
+    "name": "Phạm Minh Dũng",
+    "specialty": "production",
+    "max_active_orders": 3,
+    "active_order_count": 0
+  }
+]

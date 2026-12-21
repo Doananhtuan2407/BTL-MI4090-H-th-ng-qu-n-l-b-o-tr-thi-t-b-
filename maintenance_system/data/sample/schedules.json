@@ -1,0 +1,32 @@
+[
+  {
+    "schedule_id": "SCH001",
+    "asset_id": "EQ001",
+    "interval_days": 90,
+    "last_done_date": "2026-09-01"
+  },
+  {
+    "schedule_id": "SCH002",
+    "asset_id": "EQ002",
+    "interval_days": 90,
+    "last_done_date": "2026-10-20"
+  },
+  {
+    "schedule_id": "SCH003",
+    "asset_id": "EQ003",
+    "interval_days": 180,
+    "last_done_date": "2026-07-01"
+  },
+  {
+    "schedule_id": "SCH004",
+    "asset_id": "EQ004",
+    "interval_days": 180,
+    "last_done_date": "2026-06-01"
+  },
+  {
+    "schedule_id": "SCH005",
+    "asset_id": "EQ005",
+    "interval_days": 120,
+    "last_done_date": "2026-08-15"
+  }
+]
