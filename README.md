@@ -24,7 +24,7 @@ Dữ liệu lưu dạng JSON trong thư mục `data/`, log ghi vào `logs/mainte
 
 ```bash
 pip install -r requirements-dev.txt
-python -m pytest -q          # 43 test case
+python -m pytest -q          # 41 test case
 ```
 
 ## 3. Đóng gói file thực thi
